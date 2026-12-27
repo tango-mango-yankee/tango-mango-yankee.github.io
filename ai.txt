@@ -1,0 +1,3 @@
+# No use of this site for AI training or AI answers
+User-Agent: *
+Disallow: /
